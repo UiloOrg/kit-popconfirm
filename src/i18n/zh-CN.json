@@ -1,0 +1,5 @@
+{
+  "meta.title": "气泡确认",
+  "meta.description": "在触发元素旁就地确认操作，替代系统原生 confirm；支持危险操作、加载态、受控与自定义操作。",
+  "examples.FeaturesDemo": "危险操作与受控"
+}
