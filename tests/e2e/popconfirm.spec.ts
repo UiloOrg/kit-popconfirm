@@ -16,5 +16,9 @@ test('popconfirm：打开与确认', async ({ page }, testInfo) => {
   await expect(page.locator('.u-popconfirm')).toHaveCount(0);
   await captureStep(page, testInfo, '03-confirmed');
 
+  await page.getByRole('button', { name: '清空回收站' }).click();
+  await expect(page.locator('.u-popconfirm')).toBeVisible();
+  await captureStep(page, testInfo, '04-reopen');
+
   expect(errors).toEqual([]);
 });

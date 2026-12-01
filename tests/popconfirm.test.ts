@@ -99,6 +99,40 @@ describe('UPopconfirm', () => {
     expect(wrapper.find('.u-popconfirm__icon').exists()).toBe(false);
   });
 
+  it('容器自动回收后再次打开会重建挂载点', async () => {
+    const title = `reopen-${Date.now()}`;
+    const panels = (): Element[] =>
+      Array.from(document.querySelectorAll('.u-popconfirm__title')).filter(
+        (element) => element.textContent === title,
+      );
+    const wrapper = mount(UPopconfirm, {
+      props: { title },
+      slots: { default: () => h('button', { type: 'button' }, '触发') },
+      attachTo: document.body,
+    });
+    const trigger = wrapper.find('.u-popconfirm__trigger');
+
+    await trigger.trigger('click');
+    await nextTick();
+    expect(panels()).toHaveLength(1);
+    const firstContainer = panels()[0]?.closest('.uilo-overlay-container');
+
+    const openPanelEl = panels()[0]?.closest('.u-popconfirm') as HTMLElement;
+    (openPanelEl.querySelector('[data-popconfirm-confirm]') as HTMLElement).click();
+    await nextTick();
+    expect(wrapper.emitted('confirm')).toHaveLength(1);
+    await new Promise((resolve) => setTimeout(resolve, 20));
+    expect(panels()).toHaveLength(0);
+    expect(firstContainer?.isConnected).toBe(false);
+
+    await trigger.trigger('click');
+    await nextTick();
+    expect(panels()).toHaveLength(1);
+    expect(panels()[0]?.closest('.uilo-overlay-container')).not.toBe(firstContainer);
+
+    wrapper.unmount();
+  });
+
   it('自定义标题、说明与操作插槽', async () => {
     const wrapper = mountPopconfirm(
       { defaultOpen: true },

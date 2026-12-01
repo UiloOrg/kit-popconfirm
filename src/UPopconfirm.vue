@@ -123,7 +123,7 @@ export interface Slots {
 <script setup lang="ts">
 import { UButton } from '@uilo/kit-button';
 import { useUiloLocale } from '@uilo/kit-config';
-import { resolveOverlayContainer, useAnchorStyle, useDismiss } from '@uilo/kit-overlay';
+import { useAnchorStyle, useDismiss, useOverlayContainer } from '@uilo/kit-overlay';
 import { useId } from '@uilo/kit-use-id';
 
 import { computed, nextTick, ref, watch } from 'vue';
@@ -169,7 +169,7 @@ watch(isOpen, (value) => {
   if (value) version.value += 1;
 });
 
-const to = computed(() => resolveOverlayContainer('popconfirm', props.appendTo));
+const to = useOverlayContainer('popconfirm', () => props.appendTo);
 const placement = computed(() => props.placement);
 const style = useAnchorStyle(triggerEl, placement, { version });
 
