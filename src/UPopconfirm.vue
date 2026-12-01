@@ -171,7 +171,22 @@ watch(isOpen, (value) => {
 
 const to = useOverlayContainer('popconfirm', () => props.appendTo);
 const placement = computed(() => props.placement);
-const style = useAnchorStyle(triggerEl, placement, { version });
+const panelSize = ref({ width: 0, height: 0 });
+watch(
+  panelEl,
+  (element) => {
+    if (!element) {
+      panelSize.value = { width: 0, height: 0 };
+      return;
+    }
+    const next = { width: element.offsetWidth, height: element.offsetHeight };
+    if (next.width !== panelSize.value.width || next.height !== panelSize.value.height) {
+      panelSize.value = next;
+    }
+  },
+  { flush: 'post' },
+);
+const style = useAnchorStyle(triggerEl, placement, { version, panelSize });
 
 const active = computed(() => isOpen.value && !props.inline);
 useDismiss({ active, onDismiss: () => setOpen(false), ignore: [triggerEl, panelEl] });
