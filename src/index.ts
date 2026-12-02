@@ -1,3 +1,5 @@
+import './components-default';
+
 export { default as UPopconfirm } from './UPopconfirm.vue';
 export type {
   Emits as PopconfirmEmits,

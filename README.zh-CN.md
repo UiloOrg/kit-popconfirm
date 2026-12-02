@@ -196,10 +196,10 @@ const startLoading = (): void => {
 | -------------- | ------------------- | ----------- | ----------------------------------------------------- |
 | `open?`        | `boolean`           | `—`         | 是否显示；传入时受控。                                |
 | `defaultOpen?` | `boolean`           | `false`     | 非受控时的初始显示状态。                              |
-| `title?`       | `string`            | `—`         | 标题。                                                |
-| `description?` | `string`            | `—`         | 说明文本。                                            |
-| `confirmText?` | `string`            | `—`         | 确认按钮文案；默认取当前语言的“确认”。                |
-| `cancelText?`  | `string`            | `—`         | 取消按钮文案；默认取当前语言的“取消”。                |
+| `title?`       | `string`            | `''`        | 标题。                                                |
+| `description?` | `string`            | `''`        | 说明文本。                                            |
+| `confirmText?` | `string`            | `''`        | 确认按钮文案；默认取当前语言的“确认”。                |
+| `cancelText?`  | `string`            | `''`        | 取消按钮文案；默认取当前语言的“取消”。                |
 | `variant?`     | `PopconfirmVariant` | `'default'` | 危险级别；`danger` 使用危险按钮并把初始焦点放在取消。 |
 | `icon?`        | `PopconfirmIcon`    | `'warning'` | 图标类型。                                            |
 | `placement?`   | `Placement`         | `'top'`     | 出现位置。                                            |
@@ -208,7 +208,7 @@ const startLoading = (): void => {
 | `loading?`     | `boolean`           | `false`     | 确认按钮加载态。                                      |
 | `appendTo?`    | `OverlayTarget`     | `—`         | 挂载位置；默认使用全局 overlay 容器。                 |
 | `inline?`      | `boolean`           | `false`     | 内联渲染在文档流中，用于文档或嵌入式预览。            |
-| `label?`       | `string`            | `—`         | 面板的无障碍名称；标题存在时由标题关联。              |
+| `label?`       | `string`            | `''`        | 面板的无障碍名称；标题存在时由标题关联。              |
 
 ### 事件
 

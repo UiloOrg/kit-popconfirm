@@ -196,10 +196,10 @@ const startLoading = (): void => {
 | -------------- | ------------------- | ----------- | -------------------------------------------------------------------------- |
 | `open?`        | `boolean`           | `—`         | Whether the panel is open; controlled when provided.                       |
 | `defaultOpen?` | `boolean`           | `false`     | Initial open state when uncontrolled.                                      |
-| `title?`       | `string`            | `—`         | Title.                                                                     |
-| `description?` | `string`            | `—`         | Description.                                                               |
-| `confirmText?` | `string`            | `—`         | Confirm button label; defaults to the locale "confirm" label.              |
-| `cancelText?`  | `string`            | `—`         | Cancel button label; defaults to the locale "cancel" label.                |
+| `title?`       | `string`            | `''`        | Title.                                                                     |
+| `description?` | `string`            | `''`        | Description.                                                               |
+| `confirmText?` | `string`            | `''`        | Confirm button label; defaults to the locale "confirm" label.              |
+| `cancelText?`  | `string`            | `''`        | Cancel button label; defaults to the locale "cancel" label.                |
 | `variant?`     | `PopconfirmVariant` | `'default'` | Danger level; `danger` uses a destructive button and focuses cancel first. |
 | `icon?`        | `PopconfirmIcon`    | `'warning'` | Icon type.                                                                 |
 | `placement?`   | `Placement`         | `'top'`     | Placement.                                                                 |
@@ -208,7 +208,7 @@ const startLoading = (): void => {
 | `loading?`     | `boolean`           | `false`     | Loading state for the confirm button.                                      |
 | `appendTo?`    | `OverlayTarget`     | `—`         | Mount target; defaults to the global overlay container.                    |
 | `inline?`      | `boolean`           | `false`     | Render inline in the document flow for docs or embedded previews.          |
-| `label?`       | `string`            | `—`         | Accessible name for the panel; linked to the title when present.           |
+| `label?`       | `string`            | `''`        | Accessible name for the panel; linked to the title when present.           |
 
 ### Events
 

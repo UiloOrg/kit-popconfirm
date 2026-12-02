@@ -122,14 +122,14 @@ export interface Slots {
 
 <script setup lang="ts">
 import { UButton } from '@uilo/kit-button';
-import { useUiloLocale } from '@uilo/kit-config';
+import { useUiloLocale, useComponentProps } from '@uilo/kit-config';
 import { useAnchorStyle, useDismiss, useOverlayContainer } from '@uilo/kit-overlay';
 import { useId } from '@uilo/kit-use-id';
-
 import { computed, nextTick, ref, watch } from 'vue';
+
 import type { OverlayTarget, Placement } from '@uilo/kit-overlay';
 
-const props = withDefaults(defineProps<Props>(), {
+const rawProps = withDefaults(defineProps<Props>(), {
   open: undefined,
   defaultOpen: false,
   title: '',
@@ -146,6 +146,7 @@ const props = withDefaults(defineProps<Props>(), {
   label: '',
 });
 const emit = defineEmits<Emits>();
+const props = useComponentProps('UPopconfirm', rawProps);
 const { locale } = useUiloLocale();
 defineSlots<Slots>();
 
@@ -170,7 +171,7 @@ watch(isOpen, (value) => {
 });
 
 const to = useOverlayContainer('popconfirm', () => props.appendTo);
-const placement = computed(() => props.placement);
+const resolvedPlacement = computed(() => props.placement);
 const panelSize = ref({ width: 0, height: 0 });
 watch(
   panelEl,
@@ -186,7 +187,7 @@ watch(
   },
   { flush: 'post' },
 );
-const style = useAnchorStyle(triggerEl, placement, { version, panelSize });
+const style = useAnchorStyle(triggerEl, resolvedPlacement, { version, panelSize });
 
 const active = computed(() => isOpen.value && !props.inline);
 useDismiss({ active, onDismiss: () => setOpen(false), ignore: [triggerEl, panelEl] });
