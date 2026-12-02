@@ -21,21 +21,44 @@ import { UPopconfirm } from '@uilo/kit-popconfirm';
 .gallery-demo {
   box-sizing: border-box;
   display: flex;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
-  width: 180px;
-  padding: var(--uilo-space-3);
-  background: var(--uilo-color-bg-surface);
+  width: 200px;
+  padding: var(--uilo-space-2);
   border-radius: var(--uilo-radius-lg);
-  box-shadow: var(--uilo-shadow-sm);
+  background-color: var(--uilo-color-bg-subtle);
 }
 
-.gallery-demo :deep(.u-popconfirm) {
+.gallery-demo :deep(.u-popconfirm__trigger) {
+  display: none;
+}
+
+.gallery-demo :deep(.u-popconfirm.is-inline) {
+  width: 186px;
   min-width: 0;
+  margin-bottom: 0;
   padding: var(--uilo-space-2);
+  border-radius: var(--uilo-radius-md);
+  box-shadow: var(--uilo-shadow-md);
+}
+
+.gallery-demo :deep(.u-popconfirm__title) {
+  font-size: var(--uilo-font-size-12);
+  white-space: nowrap;
+}
+
+.gallery-demo :deep(.u-popconfirm__description) {
+  font-size: var(--uilo-font-size-12);
 }
 
 .gallery-demo :deep(.u-popconfirm__actions) {
   margin-top: var(--uilo-space-2);
+}
+
+.gallery-demo :deep(.u-popconfirm__actions .u-button) {
+  height: 24px;
+  padding: 0 var(--uilo-space-2);
+  font-size: var(--uilo-font-size-12);
 }
 </style>
