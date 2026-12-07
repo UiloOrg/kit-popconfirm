@@ -341,13 +341,13 @@ const onPanelKeydown = (event: KeyboardEvent): void => {
   z-index: var(--uilo-z-floating);
   box-sizing: border-box;
   width: max-content;
-  min-width: 240px;
-  max-width: 320px;
+  min-width: var(--uilo-size-240);
+  max-width: var(--uilo-size-320);
   padding: var(--uilo-space-3);
   color: var(--uilo-color-text-primary);
   font-family: var(--uilo-font-sans);
   background: var(--uilo-color-bg-raised);
-  border: 1px solid var(--uilo-color-border-default);
+  border: var(--uilo-border-width-hairline) solid var(--uilo-color-border-default);
   border-radius: var(--uilo-radius-lg);
   box-shadow: var(--uilo-shadow-md);
 }
@@ -370,8 +370,8 @@ const onPanelKeydown = (event: KeyboardEvent): void => {
   flex-shrink: 0;
   align-items: center;
   justify-content: center;
-  width: 20px;
-  height: 20px;
+  width: var(--uilo-size-20);
+  height: var(--uilo-size-20);
   color: var(--uilo-color-state-warning);
 }
 
@@ -380,8 +380,8 @@ const onPanelKeydown = (event: KeyboardEvent): void => {
 }
 
 .u-popconfirm__icon-svg {
-  width: 18px;
-  height: 18px;
+  width: var(--uilo-size-18);
+  height: var(--uilo-size-18);
 }
 
 .u-popconfirm__content {
