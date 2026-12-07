@@ -24,7 +24,7 @@ import { UPopconfirm } from '@uilo/kit-popconfirm';
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  width: 200px;
+  width: calc(200 * var(--uilo-unit));
   padding: var(--uilo-space-2);
   border-radius: var(--uilo-radius-lg);
   background-color: var(--uilo-color-bg-subtle);
@@ -35,7 +35,7 @@ import { UPopconfirm } from '@uilo/kit-popconfirm';
 }
 
 .gallery-demo :deep(.u-popconfirm.is-inline) {
-  width: 186px;
+  width: calc(186 * var(--uilo-unit));
   min-width: 0;
   margin-bottom: 0;
   padding: var(--uilo-space-2);
@@ -57,7 +57,7 @@ import { UPopconfirm } from '@uilo/kit-popconfirm';
 }
 
 .gallery-demo :deep(.u-popconfirm__actions .u-button) {
-  height: 24px;
+  height: var(--uilo-size-24);
   padding: 0 var(--uilo-space-2);
   font-size: var(--uilo-font-size-12);
 }
