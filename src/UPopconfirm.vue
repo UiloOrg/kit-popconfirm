@@ -130,6 +130,7 @@ import { computed, nextTick, ref, watch } from 'vue';
 import type { OverlayTarget, Placement } from '@uilo/kit-overlay';
 
 const rawProps = withDefaults(defineProps<Props>(), {
+  appendTo: undefined,
   open: undefined,
   defaultOpen: false,
   title: '',
@@ -342,7 +343,7 @@ const onPanelKeydown = (event: KeyboardEvent): void => {
   box-sizing: border-box;
   width: max-content;
   min-width: var(--uilo-size-240);
-  max-width: var(--uilo-size-320);
+  max-width: min(var(--uilo-size-320), calc(100vw - var(--uilo-space-4)));
   padding: var(--uilo-space-3);
   color: var(--uilo-color-text-primary);
   font-family: var(--uilo-font-sans);
