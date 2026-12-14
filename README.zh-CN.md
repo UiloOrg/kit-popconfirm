@@ -16,7 +16,7 @@
 - 分类：浮层
 - 起始版本：0.2.0
 - 仓库：[UiloOrg/kit-popconfirm](https://github.com/UiloOrg/kit-popconfirm)
-- 文档：[uilo.dev/zh-CN/components/popconfirm](https://uilo.dev/zh-CN/components/popconfirm)
+- 文档：[uiloorg.github.io/kit/zh-CN/components/popconfirm](https://uiloorg.github.io/kit/zh-CN/components/popconfirm)
 
 ## 安装
 
