@@ -32,7 +32,7 @@ import { UPopconfirm } from '@uilo/kit-popconfirm';
 
 ## 示例
 
-### 基础用法
+### BasicDemo
 
 ```vue
 <script setup lang="ts">
