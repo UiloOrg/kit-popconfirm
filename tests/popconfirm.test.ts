@@ -2,7 +2,7 @@ import { mount } from '@vue/test-utils';
 import { describe, expect, it } from 'vitest';
 import { h, nextTick } from 'vue';
 
-import UPopconfirm from '../src/UPopconfirm.vue';
+import { UPopconfirm } from '../src';
 
 const mountPopconfirm = (
   props: Record<string, unknown> = {},
