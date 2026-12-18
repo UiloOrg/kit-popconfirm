@@ -88,19 +88,5 @@
   },
   "publishConfig": {
     "access": "restricted"
-  },
-  "uilo": {
-    "name": "UPopconfirm",
-    "since": "0.2.0",
-    "examplesOrder": [
-      "BasicDemo",
-      "FeaturesDemo"
-    ],
-    "readmeBanner": {
-      "light": "./assets/uilo-kit-lockup.svg",
-      "dark": "./assets/uilo-kit-lockup-dark.svg",
-      "alt": "Uilo Kit",
-      "width": 168
-    }
   }
 }
