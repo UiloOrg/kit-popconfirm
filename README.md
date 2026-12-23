@@ -9,8 +9,6 @@
 
 English | [简体中文](https://github.com/UiloOrg/kit-popconfirm/blob/main/README.zh-CN.md)
 
-> Auto-generated. Edit TSDoc in the component `<script>` block, copy in `src/i18n/*.json`, or `uilo` in `package.json`, then run `pnpm docs:gen`.
-
 Confirm an action inline next to its trigger instead of a native confirm dialog, with danger, loading, controlled state, and custom actions.
 
 - Category: Overlay

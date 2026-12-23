@@ -9,8 +9,6 @@
 
 [English](https://github.com/UiloOrg/kit-popconfirm/blob/main/README.md) | 简体中文
 
-> 自动生成，请修改组件 `<script>` 块的 TSDoc、`src/i18n/*.json` 文案或 `package.json` 的 `uilo` 后运行 `pnpm docs:gen`。
-
 在触发元素旁就地确认操作，替代系统原生 confirm；支持危险操作、加载态、受控与自定义操作。
 
 - 分类：浮层
