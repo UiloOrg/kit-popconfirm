@@ -12,7 +12,6 @@ English | [简体中文](https://github.com/UiloOrg/kit-popconfirm/blob/main/REA
 Confirm an action inline next to its trigger instead of a native confirm dialog, with danger, loading, controlled state, and custom actions.
 
 - Category: Overlay
-- Since: 0.2.0
 - Repository: [UiloOrg/kit-popconfirm](https://github.com/UiloOrg/kit-popconfirm)
 - Documentation: [uiloorg.github.io/kit/components/popconfirm](https://uiloorg.github.io/kit/components/popconfirm)
 

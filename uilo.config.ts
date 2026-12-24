@@ -11,7 +11,6 @@ export default defineUiloConfig({
       siteId: 'kit',
       sitePath: 'components/popconfirm',
       category: { 'zh-CN': '浮层', 'en-US': 'Overlay' },
-      since: '0.2.0',
       examplesOrder: ['BasicDemo', 'FeaturesDemo'],
       readmeBanner: {
         light: './assets/uilo-kit-lockup.svg',

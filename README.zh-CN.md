@@ -12,7 +12,6 @@
 在触发元素旁就地确认操作，替代系统原生 confirm；支持危险操作、加载态、受控与自定义操作。
 
 - 分类：浮层
-- 起始版本：0.2.0
 - 仓库：[UiloOrg/kit-popconfirm](https://github.com/UiloOrg/kit-popconfirm)
 - 文档：[uiloorg.github.io/kit/zh-CN/components/popconfirm](https://uiloorg.github.io/kit/zh-CN/components/popconfirm)
 
