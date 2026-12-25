@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/uilo-kit-lockup-dark.svg" />
-    <img src="./assets/uilo-kit-lockup.svg" alt="Uilo Kit" width="168" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://uiloorg.github.io/kit/brand/uilo-kit-lockup-dark.svg" />
+    <img src="https://uiloorg.github.io/kit/brand/uilo-kit-lockup.svg" alt="Uilo Kit" width="168" />
   </picture>
 </p>
 
@@ -250,10 +250,34 @@ const startLoading = (): void => {
 'warning' | 'danger' | 'info' | 'none';
 ```
 
+#### `Placement`
+
+旧版方向类型，保留以兼容既有调用。
+
+```ts
+AnchorSide;
+```
+
 #### `PopconfirmTrigger`
 
 触发方式。
 
 ```ts
 'click' | 'manual';
+```
+
+#### `OverlayTarget`
+
+浮层挂载目标：元素、选择器或 null（默认 overlay 容器）。
+
+```ts
+HTMLElement | string | null | undefined;
+```
+
+#### `AnchorSide`
+
+浮层相对触发元素的方向。
+
+```ts
+'top' | 'bottom' | 'left' | 'right';
 ```

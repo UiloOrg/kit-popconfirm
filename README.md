@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/uilo-kit-lockup-dark.svg" />
-    <img src="./assets/uilo-kit-lockup.svg" alt="Uilo Kit" width="168" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://uiloorg.github.io/kit/brand/uilo-kit-lockup-dark.svg" />
+    <img src="https://uiloorg.github.io/kit/brand/uilo-kit-lockup.svg" alt="Uilo Kit" width="168" />
   </picture>
 </p>
 
@@ -250,10 +250,34 @@ Icon type.
 'warning' | 'danger' | 'info' | 'none';
 ```
 
+#### `Placement`
+
+Legacy side type kept for compatibility.
+
+```ts
+AnchorSide;
+```
+
 #### `PopconfirmTrigger`
 
 Trigger mode.
 
 ```ts
 'click' | 'manual';
+```
+
+#### `OverlayTarget`
+
+Overlay target: element, selector, or null for the default overlay container.
+
+```ts
+HTMLElement | string | null | undefined;
+```
+
+#### `AnchorSide`
+
+Side of the floating layer relative to its trigger.
+
+```ts
+'top' | 'bottom' | 'left' | 'right';
 ```
